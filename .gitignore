@@ -1,0 +1,19 @@
+# Vivado generated files
+*.log
+*.jou
+*.pb
+*.backup.jou
+*.backup.log
+work/
+xsim.dir/
+Clock.cache/
+Clock.hw/
+Clock.ip_user_files/
+Clock.runs/
+Clock.sim/
+Clock.srcs/sim_1/new/xsim.dir/
+Clock.srcs/sources_1/new/xsim.dir/
+Clock.utils/
+Clock.xpr
+transcript
+dfx_runtime.txt
